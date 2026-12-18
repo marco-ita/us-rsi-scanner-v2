@@ -1,127 +1,398 @@
 Ticker,Nome Asset,Prezzo ($),RSI 14,Stato RSI,SMA 40 ($),Trend SMA 40,SMA 200 ($),Trend SMA 200,Posizione Medie
 MSFT,Microsoft,422.29,27.77,Ipervenduto (RSI ≤ 30) 🟢,486.98,In Declino 🔴,460.08,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 AXP,American Express CO,289.07,29.6,Ipervenduto (RSI ≤ 30) 🟢,315.83,In Declino 🔴,321.07,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-BA,Boeing,150.52,29.56,Ipervenduto (RSI ≤ 30) 🟢,180.94,In Declino 🔴,202.16,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BA,Boeing,150.52,29.56,Ipervenduto (RSI ≤ 30) 🟢,180.94,In Declino 🔴,202.18,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 BAC,Bank of America Corp,44.78,28.31,Ipervenduto (RSI ≤ 30) 🟢,51.46,In Declino 🔴,52.02,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 CVX,Chevron,192.81,27.37,Ipervenduto (RSI ≤ 30) 🟢,209.02,In Declino 🔴,184.46,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-JPM,JPMorgan Chase & Co,292.01,25.97,Ipervenduto (RSI ≤ 30) 🟢,328.45,In Declino 🔴,312.7,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+JPM,JPMorgan Chase & Co,292.01,25.97,Ipervenduto (RSI ≤ 30) 🟢,328.45,In Declino 🔴,312.74,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 PFE,Pfizer,25.5,25.02,Ipervenduto (RSI ≤ 30) 🟢,28.19,In Declino 🔴,26.56,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 XOM,ExxonMobil Holdings Corp,146.9,25.61,Ipervenduto (RSI ≤ 30) 🟢,162.83,In Declino 🔴,143.5,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-C,Citigroup,105.46,29.15,Ipervenduto (RSI ≤ 30) 🟢,121.69,In Declino 🔴,114.07,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-HSBC,HSBC-ADR,74.28,23.63,Ipervenduto (RSI ≤ 30) 🟢,89.11,In Declino 🔴,83.21,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+C,Citigroup,105.46,29.15,Ipervenduto (RSI ≤ 30) 🟢,121.69,In Declino 🔴,114.08,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+HSBC,HSBC-ADR,74.28,23.63,Ipervenduto (RSI ≤ 30) 🟢,89.11,In Declino 🔴,83.22,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 VERU,Veru Inc,1.5,29.16,Ipervenduto (RSI ≤ 30) 🟢,2.2,In Declino 🔴,3.09,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-EFV,iShares MSCI EAFE Value ETF,36.1,24.69,Ipervenduto (RSI ≤ 30) 🟢,39.25,In Declino 🔴,36.91,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+EFV,iShares MSCI EAFE Value ETF,36.1,24.69,Ipervenduto (RSI ≤ 30) 🟢,39.25,In Declino 🔴,36.92,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 FVD,First Trust Value Line Dividend Index Fund,48.43,29.8,Ipervenduto (RSI ≤ 30) 🟢,50.05,In Declino 🔴,47.91,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 FNDX,Schwab Fundamental U.S. Large Company Index ETF,30.24,29.35,Ipervenduto (RSI ≤ 30) 🟢,31.91,In Declino 🔴,29.28,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 PDBC,Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF ,12.81,16.14,Ipervenduto (RSI ≤ 30) 🟢,17.33,In Declino 🔴,16.21,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 PBR,Petroleo Brasileiro SA Petrobras-ADR,15.14,24.87,Ipervenduto (RSI ≤ 30) 🟢,18.87,In Declino 🔴,17.06,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 CX,"Cemex, S.A.B. de C.V.-ADR",8.73,29.58,Ipervenduto (RSI ≤ 30) 🟢,10.28,In Declino 🔴,10.19,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 TV,"Grupo Televisa, S.A.B.-ADR",1.81,26.05,Ipervenduto (RSI ≤ 30) 🟢,2.25,In Declino 🔴,2.5,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-SMG,Scotts Miracle-Gro Company,51.19,28.25,Ipervenduto (RSI ≤ 30) 🟢,59.15,In Declino 🔴,60.82,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-XIFR,XPLR Infrastructure LP,5.33,22.49,Ipervenduto (RSI ≤ 30) 🟢,8.41,In Declino 🔴,10.09,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-TLRY,Tilray Brands Inc,1.78,29.22,Ipervenduto (RSI ≤ 30) 🟢,2.96,In Declino 🔴,5.91,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-UBER,Uber Technologies Inc.,58.3,26.7,Ipervenduto (RSI ≤ 30) 🟢,67.67,In Declino 🔴,75.2,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SMG,Scotts Miracle-Gro Company,51.19,28.25,Ipervenduto (RSI ≤ 30) 🟢,59.15,In Declino 🔴,60.81,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+XIFR,XPLR Infrastructure LP,5.33,22.49,Ipervenduto (RSI ≤ 30) 🟢,8.41,In Declino 🔴,10.08,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TLRY,Tilray Brands Inc,1.78,29.22,Ipervenduto (RSI ≤ 30) 🟢,2.96,In Declino 🔴,5.9,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+UBER,Uber Technologies Inc.,58.3,26.7,Ipervenduto (RSI ≤ 30) 🟢,67.67,In Declino 🔴,75.22,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 CXM,Sprinklr Inc,5.65,28.97,Ipervenduto (RSI ≤ 30) 🟢,6.27,In Declino 🔴,6.68,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-BIRK,Birkenstock Holding Ltd,25.26,28.98,Ipervenduto (RSI ≤ 30) 🟢,33.85,In Declino 🔴,40.45,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-SDHC,Smith Douglas Homes Corp,7.17,25.75,Ipervenduto (RSI ≤ 30) 🟢,9.88,In Declino 🔴,14.57,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-ALO.PA,Alstom SA,8.47,28.02,Ipervenduto (RSI ≤ 30) 🟢,12.4,In Declino 🔴,17.88,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-KER.PA,Kering SA,162.9,26.93,Ipervenduto (RSI ≤ 30) 🟢,199.88,In Declino 🔴,235.24,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-ORA.PA,Orange,16.42,72.85,Ipercomprato (RSI ≥ 70) 🔴,15.27,In Crescita 🟢,15.03,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-ENI.MI,Eni Energy Company,22.66,28.14,Ipervenduto (RSI ≤ 30) 🟢,24.5,In Declino 🔴,20.59,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-LDO.MI,Leonardo SpA,57.48,72.0,Ipercomprato (RSI ≥ 70) 🔴,51.82,In Crescita 🟢,50.58,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-MONC.MI,Moncler,36.35,23.84,Ipervenduto (RSI ≤ 30) 🟢,42.96,In Declino 🔴,49.57,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-SFER.MI,Salvatore Ferragamo Company,5.26,24.56,Ipervenduto (RSI ≤ 30) 🟢,6.85,In Declino 🔴,7.32,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-CABK.MC,Caixabank,10.35,27.06,Ipervenduto (RSI ≤ 30) 🟢,11.79,In Declino 🔴,10.61,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-GRF.MC,Grifols SA,9.38,28.96,Ipervenduto (RSI ≤ 30) 🟢,10.26,In Declino 🔴,10.08,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-OHLA.MC,OHL,0.42,72.73,Ipercomprato (RSI ≥ 70) 🔴,0.37,In Crescita 🟢,0.39,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+BIRK,Birkenstock Holding Ltd,25.26,28.98,Ipervenduto (RSI ≤ 30) 🟢,33.85,In Declino 🔴,40.44,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SDHC,Smith Douglas Homes Corp,7.17,25.75,Ipervenduto (RSI ≤ 30) 🟢,9.88,In Declino 🔴,14.56,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ALO.PA,Alstom SA,8.35,26.86,Ipervenduto (RSI ≤ 30) 🟢,12.3,In Declino 🔴,17.83,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+KER.PA,Kering SA,152.74,20.22,Ipervenduto (RSI ≤ 30) 🟢,198.7,In Declino 🔴,234.8,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MC.PA,LVMH Moet Hennessy Louis Vuitton SA,357.7,26.65,Ipervenduto (RSI ≤ 30) 🟢,405.74,In Declino 🔴,483.7,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ORA.PA,Orange,16.58,74.53,Ipercomprato (RSI ≥ 70) 🔴,15.3,In Crescita 🟢,15.04,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ENI.MI,Eni Energy Company,22.45,26.81,Ipervenduto (RSI ≤ 30) 🟢,24.45,In Declino 🔴,20.6,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+STLAM.MI,Stellantis NV,2.58,26.22,Ipervenduto (RSI ≤ 30) 🟢,3.82,In Declino 🔴,6.36,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MONC.MI,Moncler,34.74,19.27,Ipervenduto (RSI ≤ 30) 🟢,42.75,In Declino 🔴,49.5,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MFEB.MI,MFE - MediaForEurope NV,2.37,29.61,Ipervenduto (RSI ≤ 30) 🟢,2.93,In Declino 🔴,3.59,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SFER.MI,Salvatore Ferragamo Company,5.02,20.88,Ipervenduto (RSI ≤ 30) 🟢,6.8,In Declino 🔴,7.3,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BKT.MC,Bankinter,12.54,29.0,Ipervenduto (RSI ≤ 30) 🟢,14.5,In Declino 🔴,13.82,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CABK.MC,Caixabank,10.35,27.06,Ipervenduto (RSI ≤ 30) 🟢,11.79,In Declino 🔴,10.62,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+GRF.MC,Grifols SA,9.22,26.9,Ipervenduto (RSI ≤ 30) 🟢,10.23,In Declino 🔴,10.07,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 IBIT,iShares Bitcoin Trust,24.76,21.02,Ipervenduto (RSI ≤ 30) 🟢,37.92,In Declino 🔴,45.49,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-TBIT,21Shares Bitcoin ETF,14.49,20.81,Ipervenduto (RSI ≤ 30) 🟢,22.21,In Declino 🔴,26.63,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-TDTH,Trident Digital Tech Holdings Ltd,0.17,29.91,Ipervenduto (RSI ≤ 30) 🟢,0.98,In Declino 🔴,9.07,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TBIT,21Shares Bitcoin ETF,15.26,28.21,Ipervenduto (RSI ≤ 30) 🟢,22.03,In Declino 🔴,26.57,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TDTH,Trident Digital Tech Holdings Ltd,0.17,29.91,Ipervenduto (RSI ≤ 30) 🟢,0.98,In Declino 🔴,9.02,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 XOS,XOS Inc,1.15,22.86,Ipervenduto (RSI ≤ 30) 🟢,2.17,In Declino 🔴,2.61,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 GUNR,Northern Trust Morningstar Global Upstream Natural Resources ETF,47.2,27.59,Ipervenduto (RSI ≤ 30) 🟢,51.93,In Declino 🔴,49.27,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-IJS,iShares S&P Small-Cap 600 Value ETF,119.26,28.36,Ipervenduto (RSI ≤ 30) 🟢,130.02,In Declino 🔴,122.52,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-FNDF,Schwab Fundamental International Large Company Index ETF ,48.57,26.58,Ipervenduto (RSI ≤ 30) 🟢,52.81,In Declino 🔴,48.81,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-ESGD,iShares ESG Aware MSCI EAFE ETF ,94.98,29.31,Ipervenduto (RSI ≤ 30) 🟢,101.55,In Declino 🔴,97.75,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+IJS,iShares S&P Small-Cap 600 Value ETF,119.26,28.36,Ipervenduto (RSI ≤ 30) 🟢,130.02,In Declino 🔴,122.5,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FNDF,Schwab Fundamental International Large Company Index ETF ,48.57,26.58,Ipervenduto (RSI ≤ 30) 🟢,52.81,In Declino 🔴,48.82,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ESGD,iShares ESG Aware MSCI EAFE ETF ,94.98,29.31,Ipervenduto (RSI ≤ 30) 🟢,101.55,In Declino 🔴,97.76,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 EWA,Ishares MSCI Australia ETF,25.6,23.79,Ipervenduto (RSI ≤ 30) 🟢,28.48,In Declino 🔴,27.8,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 COMT,iShares GSCI Commodity Dynamic Roll Strategy ETF,20.81,10.61,Ipervenduto (RSI ≤ 30) 🟢,34.41,In Declino 🔴,31.41,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 IYE,iShares U.S. Energy ETF,59.9,28.05,Ipervenduto (RSI ≤ 30) 🟢,65.86,In Declino 🔴,58.36,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 IXC,iShares Global Energy ETF ,51.47,25.42,Ipervenduto (RSI ≤ 30) 🟢,57.38,In Declino 🔴,51.02,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-COF,Capital One Financial Corp,163.51,19.06,Ipervenduto (RSI ≤ 30) 🟢,192.07,In Declino 🔴,200.71,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+COF,Capital One Financial Corp,163.51,19.06,Ipervenduto (RSI ≤ 30) 🟢,192.07,In Declino 🔴,200.73,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 M,Macy's Inc,17.75,28.09,Ipervenduto (RSI ≤ 30) 🟢,22.46,In Declino 🔴,20.17,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-MET,Metlife Inc,85.99,23.7,Ipervenduto (RSI ≤ 30) 🟢,96.74,In Declino 🔴,87.1,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-SHEL,Shell PLC (ADR),89.39,29.14,Ipervenduto (RSI ≤ 30) 🟢,96.3,In Declino 🔴,84.79,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-WFC,Wells Fargo & Co,74.24,28.97,Ipervenduto (RSI ≤ 30) 🟢,82.16,In Declino 🔴,82.07,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-AIG,American International Group Inc,73.29,29.69,Ipervenduto (RSI ≤ 30) 🟢,78.6,In Declino 🔴,78.29,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-DOW,Dow Inc.,25.03,22.78,Ipervenduto (RSI ≤ 30) 🟢,29.92,In Declino 🔴,30.74,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MET,Metlife Inc,85.99,23.7,Ipervenduto (RSI ≤ 30) 🟢,96.74,In Declino 🔴,87.09,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+SHEL,Shell PLC (ADR),89.39,29.14,Ipervenduto (RSI ≤ 30) 🟢,96.3,In Declino 🔴,84.8,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+WFC,Wells Fargo & Co,74.24,28.97,Ipervenduto (RSI ≤ 30) 🟢,82.16,In Declino 🔴,82.08,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+AIG,American International Group Inc,73.29,29.69,Ipervenduto (RSI ≤ 30) 🟢,78.6,In Declino 🔴,78.3,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+DOW,Dow Inc.,25.03,22.78,Ipervenduto (RSI ≤ 30) 🟢,29.92,In Declino 🔴,30.73,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 COP,ConocoPhillips Co,123.54,29.11,Ipervenduto (RSI ≤ 30) 🟢,133.93,In Declino 🔴,116.17,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-CI,Cigna Group,247.4,24.22,Ipervenduto (RSI ≤ 30) 🟢,280.03,In Declino 🔴,286.47,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-SNEX,StoneX Group Inc,34.74,27.78,Ipervenduto (RSI ≤ 30) 🟢,52.9,In Declino 🔴,54.83,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-EXC,Exelon Corp,42.79,28.13,Ipervenduto (RSI ≤ 30) 🟢,44.69,In Declino 🔴,44.79,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CI,Cigna Group,247.4,24.22,Ipervenduto (RSI ≤ 30) 🟢,280.03,In Declino 🔴,286.51,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SNEX,StoneX Group Inc,34.74,27.78,Ipervenduto (RSI ≤ 30) 🟢,52.9,In Declino 🔴,54.84,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+EXC,Exelon Corp,42.79,28.13,Ipervenduto (RSI ≤ 30) 🟢,44.69,In Declino 🔴,44.8,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 AFL,Aflac Inc,112.38,25.64,Ipervenduto (RSI ≤ 30) 🟢,120.86,In Declino 🔴,114.6,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 USB,US Bancorp,50.74,23.06,Ipervenduto (RSI ≤ 30) 🟢,58.2,In Declino 🔴,54.79,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 XRX,Xerox Corp,0.55,27.02,Ipervenduto (RSI ≤ 30) 🟢,1.72,In Declino 🔴,3.07,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-WHR,Whirlpool Corp,20.3,29.45,Ipervenduto (RSI ≤ 30) 🟢,29.7,In Declino 🔴,55.49,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+WHR,Whirlpool Corp,20.3,29.45,Ipervenduto (RSI ≤ 30) 🟢,29.7,In Declino 🔴,55.46,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 DINO,HF Sinclair Corp.,81.69,29.25,Ipervenduto (RSI ≤ 30) 🟢,97.02,In Declino 🔴,72.74,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 DVN,Devon Energy Corp,39.43,29.98,Ipervenduto (RSI ≤ 30) 🟢,45.18,In Declino 🔴,42.1,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-HIG,The Hartford Financial Services Group Inc,122.95,24.69,Ipervenduto (RSI ≤ 30) 🟢,133.86,In Declino 🔴,131.91,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-EOG,EOG Resources Inc,134.25,25.97,Ipervenduto (RSI ≤ 30) 🟢,147.84,In Declino 🔴,133.88,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-GIS,General Mills Inc,30.29,28.59,Ipervenduto (RSI ≤ 30) 🟢,34.38,In Declino 🔴,41.39,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+HIG,The Hartford Financial Services Group Inc,122.95,24.69,Ipervenduto (RSI ≤ 30) 🟢,133.86,In Declino 🔴,131.93,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+EOG,EOG Resources Inc,134.25,25.97,Ipervenduto (RSI ≤ 30) 🟢,147.84,In Declino 🔴,133.87,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+GIS,General Mills Inc,30.29,28.59,Ipervenduto (RSI ≤ 30) 🟢,34.38,In Declino 🔴,41.38,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 LEA,Lear Corp,92.95,26.96,Ipervenduto (RSI ≤ 30) 🟢,113.1,In Declino 🔴,115.88,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-PNC,PNC Financial Services Group Inc,191.48,21.98,Ipervenduto (RSI ≤ 30) 🟢,222.36,In Declino 🔴,215.69,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+PNC,PNC Financial Services Group Inc,191.48,21.98,Ipervenduto (RSI ≤ 30) 🟢,222.36,In Declino 🔴,215.68,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 BMY,Bristol-Myers Squibb Co,53.46,28.35,Ipervenduto (RSI ≤ 30) 🟢,61.21,In Declino 🔴,57.56,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 FE,FirstEnergy Corp,44.18,29.23,Ipervenduto (RSI ≤ 30) 🟢,46.32,In Declino 🔴,45.65,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-L,Loews Corp,102.23,24.51,Ipervenduto (RSI ≤ 30) 🟢,109.23,In Declino 🔴,104.55,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+L,Loews Corp,102.23,24.51,Ipervenduto (RSI ≤ 30) 🟢,109.23,In Declino 🔴,104.56,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 APA,APA Corporation,38.05,26.63,Ipervenduto (RSI ≤ 30) 🟢,44.18,In Declino 🔴,34.49,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-AMP,Ameriprise Financial Inc,455.33,27.0,Ipervenduto (RSI ≤ 30) 🟢,501.57,In Declino 🔴,499.08,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+AMP,Ameriprise Financial Inc,455.33,27.0,Ipervenduto (RSI ≤ 30) 🟢,501.57,In Declino 🔴,499.05,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 PPL,PPL Corp,32.43,25.65,Ipervenduto (RSI ≤ 30) 🟢,34.78,In Declino 🔴,35.42,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 HUN,Huntsman Corp,7.22,28.81,Ipervenduto (RSI ≤ 30) 🟢,9.26,In Declino 🔴,11.23,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 BBWI,Bath & Body Works Inc,14.77,24.7,Ipervenduto (RSI ≤ 30) 🟢,18.88,In Declino 🔴,22.35,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-RGA,Reinsurance Group America Inc,241.17,28.7,Ipervenduto (RSI ≤ 30) 🟢,257.07,In Declino 🔴,225.19,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-UNM,Unum Group,71.36,29.32,Ipervenduto (RSI ≤ 30) 🟢,83.73,In Declino 🔴,82.01,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-PFG,Principal Financial Group Inc,92.41,29.38,Ipervenduto (RSI ≤ 30) 🟢,108.46,In Declino 🔴,98.54,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-APD,Air Products & Chemicals Inc,281.89,29.42,Ipervenduto (RSI ≤ 30) 🟢,301.9,In Declino 🔴,290.35,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-TFC,Truist Financial Corp,40.81,23.95,Ipervenduto (RSI ≤ 30) 🟢,47.5,In Declino 🔴,47.41,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+RGA,Reinsurance Group America Inc,241.17,28.7,Ipervenduto (RSI ≤ 30) 🟢,257.07,In Declino 🔴,225.18,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+UNM,Unum Group,71.36,29.32,Ipervenduto (RSI ≤ 30) 🟢,83.73,In Declino 🔴,82.02,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+PFG,Principal Financial Group Inc,92.41,29.38,Ipervenduto (RSI ≤ 30) 🟢,108.46,In Declino 🔴,98.55,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+APD,Air Products & Chemicals Inc,281.89,29.42,Ipervenduto (RSI ≤ 30) 🟢,301.9,In Declino 🔴,290.34,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+TFC,Truist Financial Corp,40.81,23.95,Ipervenduto (RSI ≤ 30) 🟢,47.5,In Declino 🔴,47.4,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 AAP,Advance Auto Parts Inc,36.56,29.02,Ipervenduto (RSI ≤ 30) 🟢,44.93,In Declino 🔴,48.87,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 GNW,Genworth Financial Inc,6.81,19.94,Ipervenduto (RSI ≤ 30) 🟢,8.53,In Declino 🔴,8.59,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-EMN,Eastman Chemical Co,53.35,24.04,Ipervenduto (RSI ≤ 30) 🟢,63.82,In Declino 🔴,70.59,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-ACCHD,Accendra Health Inc,3.04,95.72,Ipercomprato (RSI ≥ 70) 🔴,0.7,In Crescita 🟢,3.26,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+EMN,Eastman Chemical Co,53.35,24.04,Ipervenduto (RSI ≤ 30) 🟢,63.82,In Declino 🔴,70.58,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ACCHD,Accendra Health Inc,2.83,95.43,Ipercomprato (RSI ≥ 70) 🔴,0.74,In Crescita 🟢,3.25,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 HRL,Hormel Foods Corp,18.2,27.62,Ipervenduto (RSI ≤ 30) 🟢,21.36,In Declino 🔴,23.94,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 GME,GameStop Corp.,20.85,27.84,Ipervenduto (RSI ≤ 30) 🟢,24.04,In Declino 🔴,23.61,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 DK,Delek US Holdings Inc,50.98,29.6,Ipervenduto (RSI ≤ 30) 🟢,63.1,In Declino 🔴,47.33,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-UGI,UGI Corp,31.34,23.24,Ipervenduto (RSI ≤ 30) 🟢,35.83,In Declino 🔴,35.67,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+UGI,UGI Corp,31.34,23.24,Ipervenduto (RSI ≤ 30) 🟢,35.83,In Declino 🔴,35.68,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 MUR,Murphy Oil Corp,26.92,22.62,Ipervenduto (RSI ≤ 30) 🟢,35.18,In Declino 🔴,33.41,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 DDS,Dillards Inc,452.89,29.84,Ipervenduto (RSI ≤ 30) 🟢,591.05,In Declino 🔴,569.28,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 FITB,Fifth Third Bancorp,45.03,23.79,Ipervenduto (RSI ≤ 30) 🟢,51.59,In Declino 🔴,49.09,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-NI,Nisource Inc,41.7,28.19,Ipervenduto (RSI ≤ 30) 🟢,43.58,In Declino 🔴,43.18,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-FIS,Fidelity National Information Services Inc,22.98,27.33,Ipervenduto (RSI ≤ 30) 🟢,31.99,In Declino 🔴,49.51,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-AEE,Ameren Corp,104.82,29.89,Ipervenduto (RSI ≤ 30) 🟢,109.18,In Declino 🔴,105.72,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-AFG,American Financial Group Inc,142.87,24.98,Ipervenduto (RSI ≤ 30) 🟢,149.62,In Declino 🔴,138.67,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-INGR,Ingredion Inc,84.21,28.61,Ipervenduto (RSI ≤ 30) 🟢,93.9,In Declino 🔴,108.8,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NI,Nisource Inc,41.7,28.19,Ipervenduto (RSI ≤ 30) 🟢,43.58,In Declino 🔴,43.19,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FIS,Fidelity National Information Services Inc,22.98,27.33,Ipervenduto (RSI ≤ 30) 🟢,31.99,In Declino 🔴,49.5,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+AEE,Ameren Corp,104.82,29.89,Ipervenduto (RSI ≤ 30) 🟢,109.18,In Declino 🔴,105.73,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+AFG,American Financial Group Inc,142.87,24.98,Ipervenduto (RSI ≤ 30) 🟢,149.62,In Declino 🔴,138.66,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+INGR,Ingredion Inc,84.21,28.61,Ipervenduto (RSI ≤ 30) 🟢,93.9,In Declino 🔴,108.79,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 ORI,Old Republic International Corp,36.9,29.97,Ipervenduto (RSI ≤ 30) 🟢,39.65,In Declino 🔴,39.93,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 RF,Regions Financial Corp,23.53,21.54,Ipervenduto (RSI ≤ 30) 🟢,27.66,In Declino 🔴,27.13,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-CRM,Salesforce Inc,156.77,21.09,Ipervenduto (RSI ≤ 30) 🟢,204.74,In Declino 🔴,222.47,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-MKL,Markel Corp,1796.04,28.48,Ipervenduto (RSI ≤ 30) 🟢,1879.94,In Declino 🔴,1901.86,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-THG,The Hanover Insurance Group Inc,222.35,26.25,Ipervenduto (RSI ≤ 30) 🟢,232.71,In Declino 🔴,200.38,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+CRM,Salesforce Inc,156.77,21.09,Ipervenduto (RSI ≤ 30) 🟢,204.74,In Declino 🔴,222.39,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MKL,Markel Corp,1796.04,28.48,Ipervenduto (RSI ≤ 30) 🟢,1879.94,In Declino 🔴,1902.06,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+THG,The Hanover Insurance Group Inc,222.35,26.25,Ipervenduto (RSI ≤ 30) 🟢,232.71,In Declino 🔴,200.4,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 RJF,Raymond James Financial Inc,147.33,28.04,Ipervenduto (RSI ≤ 30) 🟢,161.42,In Declino 🔴,159.9,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 CINF,Cincinnati Financial Corp,172.62,29.44,Ipervenduto (RSI ≤ 30) 🟢,179.12,In Declino 🔴,165.86,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-ATO,Atmos Energy Corp,160.9,28.74,Ipervenduto (RSI ≤ 30) 🟢,169.33,In Declino 🔴,168.28,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-CF,CF Industries Holdings Inc,105.42,29.74,Ipervenduto (RSI ≤ 30) 🟢,118.2,In Declino 🔴,107.43,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-MTB,M&T Bank Corporation,185.01,20.24,Ipervenduto (RSI ≤ 30) 🟢,216.71,In Declino 🔴,212.62,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-WSM,Williams-Sonoma Inc,182.3,29.47,Ipervenduto (RSI ≤ 30) 🟢,223.46,In Declino 🔴,208.19,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-FAF,First American Financial Corp,57.69,29.54,Ipervenduto (RSI ≤ 30) 🟢,65.07,In Declino 🔴,65.41,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-ANDE,Andersons Inc,40.46,24.35,Ipervenduto (RSI ≤ 30) 🟢,56.0,In Declino 🔴,57.69,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-NTRS,Northern Trust Corp,150.89,29.94,Ipervenduto (RSI ≤ 30) 🟢,169.8,In Declino 🔴,152.97,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-NVR,NVR Inc,4920.13,27.59,Ipervenduto (RSI ≤ 30) 🟢,5888.53,In Declino 🔴,6677.48,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ATO,Atmos Energy Corp,160.9,28.74,Ipervenduto (RSI ≤ 30) 🟢,169.33,In Declino 🔴,168.29,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CF,CF Industries Holdings Inc,105.42,29.74,Ipervenduto (RSI ≤ 30) 🟢,118.2,In Declino 🔴,107.42,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+MTB,M&T Bank Corporation,185.01,20.24,Ipervenduto (RSI ≤ 30) 🟢,216.71,In Declino 🔴,212.61,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+WSM,Williams-Sonoma Inc,182.3,29.47,Ipervenduto (RSI ≤ 30) 🟢,223.46,In Declino 🔴,208.17,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FAF,First American Financial Corp,57.69,29.54,Ipervenduto (RSI ≤ 30) 🟢,65.07,In Declino 🔴,65.4,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ANDE,Andersons Inc,40.46,24.35,Ipervenduto (RSI ≤ 30) 🟢,56.0,In Declino 🔴,57.68,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NTRS,Northern Trust Corp,150.89,29.94,Ipervenduto (RSI ≤ 30) 🟢,169.8,In Declino 🔴,152.98,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+NVR,NVR Inc,4920.13,27.59,Ipervenduto (RSI ≤ 30) 🟢,5888.53,In Declino 🔴,6676.53,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 KEY,KeyCorp,17.41,23.32,Ipervenduto (RSI ≤ 30) 🟢,20.41,In Declino 🔴,20.1,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 GEF,Greif Inc,59.38,20.08,Ipervenduto (RSI ≤ 30) 🟢,73.51,In Declino 🔴,70.37,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 CNO,CNO Financial Group Inc,49.55,23.89,Ipervenduto (RSI ≤ 30) 🟢,54.34,In Declino 🔴,47.48,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-TROW,T Rowe Price Group Inc,92.1,25.57,Ipervenduto (RSI ≤ 30) 🟢,104.64,In Declino 🔴,103.97,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-VIRP.PA,Virbac SA,386.5,73.26,Ipercomprato (RSI ≥ 70) 🔴,345.99,In Crescita 🟢,338.24,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-PBR-A,Petroleo Brasileiro ADR,13.53,25.82,Ipervenduto (RSI ≤ 30) 🟢,16.82,In Declino 🔴,15.45,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-FANG,Diamondback Energy Inc,162.59,28.88,Ipervenduto (RSI ≤ 30) 🟢,186.37,In Declino 🔴,176.26,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-FFIV,F5 Networks Inc,436.95,70.18,Ipercomprato (RSI ≥ 70) 🔴,382.36,In Crescita 🟢,344.2,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-IIPR,Innovative Industrial Properties Inc. A,43.51,25.39,Ipervenduto (RSI ≤ 30) 🟢,51.5,In Declino 🔴,55.23,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-VRDN,Viridian Therapeutics Inc,39.96,74.27,Ipercomprato (RSI ≥ 70) 🔴,28.88,In Crescita 🟢,22.8,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-GDOT,Green Dot Corp,10.03,28.97,Ipervenduto (RSI ≤ 30) 🟢,11.77,In Declino 🔴,11.83,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-USNA,USANA Health Sciences Inc,17.94,72.76,Ipercomprato (RSI ≥ 70) 🔴,15.13,In Crescita 🟢,20.18,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-BBVA,Banco Bilbao Vizcaya Argentaria SA-ADR,21.83,28.46,Ipervenduto (RSI ≤ 30) 🟢,25.21,In Declino 🔴,22.45,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+TROW,T Rowe Price Group Inc,92.1,25.57,Ipervenduto (RSI ≤ 30) 🟢,104.64,In Declino 🔴,103.95,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+GL,Globe Life Inc,140.77,24.31,Ipervenduto (RSI ≤ 30) 🟢,160.02,In Declino 🔴,151.06,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+RMS.PA,Hermes International,1165.0,26.4,Ipervenduto (RSI ≤ 30) 🟢,1343.73,In Declino 🔴,1764.66,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MPCC.OL,MPC Container Ships ASA,21.65,27.06,Ipervenduto (RSI ≤ 30) 🟢,25.09,In Declino 🔴,22.49,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+BAKKA.OL,P/F Bakkafrost,393.6,29.9,Ipervenduto (RSI ≤ 30) 🟢,432.87,In Declino 🔴,460.03,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BMO,Bank of Montreal,144.14,24.79,Ipervenduto (RSI ≤ 30) 🟢,164.82,In Declino 🔴,147.41,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+FIBK,First Interstate BancSystem Inc,30.66,19.56,Ipervenduto (RSI ≤ 30) 🟢,35.84,In Declino 🔴,34.59,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+UMBF,UMB Financial Corp,113.39,23.26,Ipervenduto (RSI ≤ 30) 🟢,130.58,In Declino 🔴,125.23,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+UCB,United Community Banks Inc,29.48,14.61,Ipervenduto (RSI ≤ 30) 🟢,34.72,In Declino 🔴,33.24,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CBSH,Commerce Bancshares Inc,45.16,17.75,Ipervenduto (RSI ≤ 30) 🟢,53.5,In Declino 🔴,55.3,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CUBI,Customers Bancorp Inc,69.66,28.48,Ipervenduto (RSI ≤ 30) 🟢,78.15,In Declino 🔴,71.89,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FFIN,First Financial Bankshares Inc,25.26,12.38,Ipervenduto (RSI ≤ 30) 🟢,30.22,In Declino 🔴,32.62,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+UBSI,United Bankshares Inc/WV,40.59,19.17,Ipervenduto (RSI ≤ 30) 🟢,46.05,In Declino 🔴,42.79,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+SEB-A.ST,Skandinaviska Enskilda Banken ser. A,196.7,28.58,Ipervenduto (RSI ≤ 30) 🟢,214.29,In Declino 🔴,196.08,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+DEMANT.CO, Demant A/S,383.4,70.16,Ipercomprato (RSI ≥ 70) 🔴,337.64,In Crescita 🟢,274.91,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+NESTE.HE,Neste Oyj,20.84,18.94,Ipervenduto (RSI ≤ 30) 🟢,27.42,In Declino 🔴,23.64,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+HWC,Hancock Whitney Corp,50.56,13.84,Ipervenduto (RSI ≤ 30) 🟢,66.15,In Declino 🔴,66.04,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+IMO,Imperial Oil Ltd.,107.94,29.07,Ipervenduto (RSI ≤ 30) 🟢,124.09,In Declino 🔴,110.57,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+BOKF,BOK Financial Corp,107.37,15.71,Ipervenduto (RSI ≤ 30) 🟢,126.07,In Declino 🔴,123.28,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+GBCI,Glacier Bancorp Inc,38.32,15.46,Ipervenduto (RSI ≤ 30) 🟢,45.5,In Declino 🔴,46.47,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CBU,Community Bank System Inc,52.51,14.79,Ipervenduto (RSI ≤ 30) 🟢,61.42,In Declino 🔴,61.27,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CVBF,CVB Financial Corp,19.4,26.03,Ipervenduto (RSI ≤ 30) 🟢,21.64,In Declino 🔴,20.83,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FULT,Fulton Financial Corp,19.61,21.2,Ipervenduto (RSI ≤ 30) 🟢,22.64,In Declino 🔴,21.35,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CATY,Cathay General Bancorp,53.38,20.04,Ipervenduto (RSI ≤ 30) 🟢,60.96,In Declino 🔴,55.26,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+SFBS,ServisFirst Bancshares Inc,33.39,16.23,Ipervenduto (RSI ≤ 30) 🟢,39.54,In Declino 🔴,40.18,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FHB,First Hawaiian Inc,20.99,21.47,Ipervenduto (RSI ≤ 30) 🟢,24.42,In Declino 🔴,25.59,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BOH,Bank of Hawaii Corp,56.97,17.66,Ipervenduto (RSI ≤ 30) 🟢,68.68,In Declino 🔴,71.89,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+EBC,Eastern Bankshares Inc,18.34,17.6,Ipervenduto (RSI ≤ 30) 🟢,21.45,In Declino 🔴,19.97,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+SFNC,Simmons First National Corp,17.44,11.08,Ipervenduto (RSI ≤ 30) 🟢,21.83,In Declino 🔴,21.24,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CASH,Meta Financial Group Inc,64.12,24.05,Ipervenduto (RSI ≤ 30) 🟢,74.48,In Declino 🔴,79.3,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+HTH,Hilltop Holdings Inc,30.54,15.02,Ipervenduto (RSI ≤ 30) 🟢,36.02,In Declino 🔴,35.48,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+LKFN,Lakeland Financial Corp,51.91,20.2,Ipervenduto (RSI ≤ 30) 🟢,59.01,In Declino 🔴,60.42,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+HOMB,Home BancShares Inc/AR,25.17,15.29,Ipervenduto (RSI ≤ 30) 🟢,28.71,In Declino 🔴,28.61,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+MCB,Metropolitan Bank Holding Corp,80.86,25.97,Ipervenduto (RSI ≤ 30) 🟢,90.43,In Declino 🔴,83.76,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FBNC,First Bancorp/Southern Pines NC,53.56,22.72,Ipervenduto (RSI ≤ 30) 🟢,61.17,In Declino 🔴,56.61,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+NJR,New Jersey Resources Corporation,51.16,29.07,Ipervenduto (RSI ≤ 30) 🟢,54.21,In Declino 🔴,52.1,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+AVA,Avista Corporation,35.83,24.74,Ipervenduto (RSI ≤ 30) 🟢,38.46,In Declino 🔴,39.01,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BAK,Braskem S.A.-ADR,0.52,25.33,Ipervenduto (RSI ≤ 30) 🟢,1.33,In Declino 🔴,2.68,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+HKD,AMTD Digital Inc ADR,0.62,20.49,Ipervenduto (RSI ≤ 30) 🟢,1.29,In Declino 🔴,1.66,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GXI.DE,Gerresheimer,38.24,71.84,Ipercomprato (RSI ≥ 70) 🔴,31.16,In Crescita 🟢,34.1,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+FNTN.DE,freenet,26.82,76.75,Ipercomprato (RSI ≥ 70) 🔴,24.48,In Crescita 🟢,26.48,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+BNR.DE,Brenntag,52.96,24.47,Ipervenduto (RSI ≤ 30) 🟢,58.73,In Declino 🔴,57.38,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+EVD.DE,CTS Eventim,73.1,76.23,Ipercomprato (RSI ≥ 70) 🔴,62.47,In Crescita 🟢,69.83,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+SAX.DE,Stroeer SE & Co KGaA,43.92,73.15,Ipercomprato (RSI ≥ 70) 🔴,38.88,In Crescita 🟢,39.79,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+PUM.DE,PUMA AG,18.3,21.49,Ipervenduto (RSI ≤ 30) 🟢,24.05,In Declino 🔴,24.45,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+JUN3.DE,Jungheinrich Aktie,19.36,29.08,Ipervenduto (RSI ≤ 30) 🟢,22.14,In Declino 🔴,27.03,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GRND,Grindr Inc.,17.58,75.76,Ipercomprato (RSI ≥ 70) 🔴,14.82,In Crescita 🟢,15.14,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+ICGB.DE,iShares China CNY Bond UCITS ETF,5.43,73.4,Ipercomprato (RSI ≥ 70) 🔴,5.19,In Crescita 🟢,4.92,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+IBCC.DE,iShares Treasury Bond 0-1yr UCITS ETF,4.66,79.06,Ipercomprato (RSI ≥ 70) 🔴,4.47,In Crescita 🟢,4.38,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+IUSB.DE,iShares Global Timber & Forestry UCITS ETF,18.32,29.24,Ipervenduto (RSI ≤ 30) 🟢,19.81,In Declino 🔴,20.97,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+IS0Z.DE,iShares Global AAA-AA Govt Bond UCITS ETF,69.71,72.55,Ipercomprato (RSI ≥ 70) 🔴,68.56,In Crescita 🟢,69.04,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+DBA,Invesco DB Agriculture Fund,25.78,29.92,Ipervenduto (RSI ≤ 30) 🟢,27.08,In Declino 🔴,27.1,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NRGU,MicroSectors US Big Oil Index 3X Leveraged ETN,34.32,26.25,Ipervenduto (RSI ≤ 30) 🟢,50.66,In Declino 🔴,37.2,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+SPPU.DE,SPDR Bloomberg SASB US Corporate ESG UCITS ETF,28.13,75.38,Ipercomprato (RSI ≥ 70) 🔴,26.94,In Crescita 🟢,26.31,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ALR.WA,Alior Bank SA,117.7,26.54,Ipervenduto (RSI ≤ 30) 🟢,134.56,In Declino 🔴,122.08,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+MAU.PA,Etablissements Maurel & Prom SA,6.01,21.53,Ipervenduto (RSI ≤ 30) 🟢,7.31,In Declino 🔴,7.21,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+IWN,iShares Russell 2000 Value ETF,192.01,27.06,Ipervenduto (RSI ≤ 30) 🟢,209.96,In Declino 🔴,196.91,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+EWH,iShares MSCI Hong Kong ETF,21.14,29.27,Ipervenduto (RSI ≤ 30) 🟢,22.39,In Declino 🔴,21.69,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+ABCB,Ameris Bancorp,68.63,14.57,Ipervenduto (RSI ≤ 30) 🟢,80.41,In Declino 🔴,78.05,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CNX,CNX Resources Corp,31.3,29.03,Ipervenduto (RSI ≤ 30) 🟢,35.21,In Declino 🔴,34.81,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+VYGR,"Voyager Therapeutics, Inc.",0.96,28.64,Ipervenduto (RSI ≤ 30) 🟢,2.11,In Declino 🔴,3.29,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MUFG,Mitsubishi UFJ Financial Group Inc-ADR,18.18,29.12,Ipervenduto (RSI ≤ 30) 🟢,20.94,In Declino 🔴,18.58,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+RY,Royal Bank of Canada,177.29,29.91,Ipervenduto (RSI ≤ 30) 🟢,194.9,In Declino 🔴,174.92,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+TALO,Talos Energy Inc,12.97,29.59,Ipervenduto (RSI ≤ 30) 🟢,15.61,In Declino 🔴,13.45,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+TKO,TKO Group Holdings Inc,221.29,73.21,Ipercomprato (RSI ≥ 70) 🔴,193.41,In Crescita 🟢,187.01,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+NAK,Northern Dynasty Minerals Ltd,0.27,29.43,Ipervenduto (RSI ≤ 30) 🟢,0.84,In Declino 🔴,1.33,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+OGEN,Oragenics Inc,0.75,23.84,Ipervenduto (RSI ≤ 30) 🟢,2.09,In Declino 🔴,10.26,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CNI,Canadian National Railway Co,116.38,28.52,Ipervenduto (RSI ≤ 30) 🟢,123.43,In Declino 🔴,112.84,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+EWBC,East West Bancorp Inc.,110.8,27.27,Ipervenduto (RSI ≤ 30) 🟢,124.8,In Declino 🔴,116.83,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+PB,Prosperity Bancshares Inc.,61.76,16.68,Ipervenduto (RSI ≤ 30) 🟢,69.51,In Declino 🔴,70.24,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TXCP,Texas Capital Bancshares Inc.,82.65,21.92,Ipervenduto (RSI ≤ 30) 🟢,94.65,In Declino 🔴,92.57,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+WTFC,Wintrust Financial Corporation,126.81,17.34,Ipervenduto (RSI ≤ 30) 🟢,147.07,In Declino 🔴,142.66,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+SR,Spire Inc.,78.14,22.96,Ipervenduto (RSI ≤ 30) 🟢,83.72,In Declino 🔴,82.09,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+AX,Axos Financial Inc,76.26,24.48,Ipervenduto (RSI ≤ 30) 🟢,88.48,In Declino 🔴,86.81,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+EGBN,Eagle Bancrp Inc,28.27,25.96,Ipervenduto (RSI ≤ 30) 🟢,30.57,In Declino 🔴,26.01,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+GRFS,Grifols SA,6.49,29.82,Ipervenduto (RSI ≤ 30) 🟢,7.68,In Declino 🔴,8.11,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NWBI,Northwest Bancshares Inc,12.6,14.38,Ipervenduto (RSI ≤ 30) 🟢,14.61,In Declino 🔴,13.82,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+NBHC,National Bank Holdings Corporation,29.27,12.36,Ipervenduto (RSI ≤ 30) 🟢,36.91,In Declino 🔴,39.52,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DIC.AE,Dubai Investments PJSC,4.27,76.06,Ipercomprato (RSI ≥ 70) 🔴,3.84,In Crescita 🟢,3.39,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+DEYAAR.AE,Deyaar Development PJSC,0.93,84.56,Ipercomprato (RSI ≥ 70) 🔴,0.78,In Crescita 🟢,0.87,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+TCBK,TriCo Bancshares,44.1,20.68,Ipervenduto (RSI ≤ 30) 🟢,50.59,In Declino 🔴,49.1,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+BUSE,First Busey Corporation,24.09,17.94,Ipervenduto (RSI ≤ 30) 🟢,28.23,In Declino 🔴,26.64,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+RBCAA,Republic Bancorp Inc,76.34,15.31,Ipervenduto (RSI ≤ 30) 🟢,89.37,In Declino 🔴,81.15,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+BFC,Bank First Corporation,117.6,12.44,Ipervenduto (RSI ≤ 30) 🟢,143.65,In Declino 🔴,136.27,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FMBH,First Mid Bancshares Inc,42.32,15.23,Ipervenduto (RSI ≤ 30) 🟢,48.48,In Declino 🔴,44.23,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FCBC,First Community Bankshares Inc,37.52,10.6,Ipervenduto (RSI ≤ 30) 🟢,44.8,In Declino 🔴,42.28,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+UVSP,Univest Financial Corporation,34.44,18.93,Ipervenduto (RSI ≤ 30) 🟢,39.78,In Declino 🔴,36.86,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+RICK,RCI Hospitality Holdings Inc,21.25,22.66,Ipervenduto (RSI ≤ 30) 🟢,26.9,In Declino 🔴,29.87,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+AMAL,Amalgamated Financial Corp,41.14,18.37,Ipervenduto (RSI ≤ 30) 🟢,47.16,In Declino 🔴,40.79,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+GRSD,Grandstand Ltd,0.26,12.34,Ipervenduto (RSI ≤ 30) 🟢,1.06,In Declino 🔴,4.65,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GLRE,Greenlight Capital Re Ltd,14.79,29.85,Ipervenduto (RSI ≤ 30) 🟢,15.65,In Declino 🔴,15.08,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+THFF,First Financial Corporation,64.63,20.45,Ipervenduto (RSI ≤ 30) 🟢,73.68,In Declino 🔴,66.81,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+PGC,Peapack-Gladstone Financial Corporation,37.32,17.49,Ipervenduto (RSI ≤ 30) 🟢,43.51,In Declino 🔴,38.25,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+NBN,Northeast Bank,112.19,27.54,Ipervenduto (RSI ≤ 30) 🟢,125.02,In Declino 🔴,115.62,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CCNE,CNB Financial Corporation,29.04,13.0,Ipervenduto (RSI ≤ 30) 🟢,33.47,In Declino 🔴,30.03,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+AROW,Arrow Financial Corporation,33.0,20.29,Ipervenduto (RSI ≤ 30) 🟢,37.15,In Declino 🔴,34.33,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+BHRB,Burke & Herbert Financial Services Corp,62.85,22.2,Ipervenduto (RSI ≤ 30) 🟢,69.16,In Declino 🔴,65.94,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+ZURA,Zura Bio Limited,0.87,27.58,Ipervenduto (RSI ≤ 30) 🟢,2.79,In Declino 🔴,3.69,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CZFS,Citizens Financial Services Inc,70.88,16.53,Ipervenduto (RSI ≤ 30) 🟢,79.73,In Declino 🔴,69.72,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ATLX,Atlas Lithium Corporation,1.08,25.2,Ipervenduto (RSI ≤ 30) 🟢,2.03,In Declino 🔴,3.74,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PDLB,Ponce Financial Group Inc,19.68,28.93,Ipervenduto (RSI ≤ 30) 🟢,20.72,In Declino 🔴,17.89,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+INBK,First Internet Bancorp,19.66,23.74,Ipervenduto (RSI ≤ 30) 🟢,24.95,In Declino 🔴,25.02,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MPAA,Motorcar Parts of America Inc,6.55,28.81,Ipervenduto (RSI ≤ 30) 🟢,9.31,In Declino 🔴,11.19,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+UPLD,Upland Software Inc,0.73,26.97,Ipervenduto (RSI ≤ 30) 🟢,2.95,In Declino 🔴,11.31,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TKC,Turkcell Iletisim Hizmetleri AS,3.84,28.47,Ipervenduto (RSI ≤ 30) 🟢,4.74,In Declino 🔴,5.65,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+OBK,Origin Bancorp Inc,46.96,26.55,Ipervenduto (RSI ≤ 30) 🟢,51.5,In Declino 🔴,45.51,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+GPRK,GeoPark Limited,7.4,22.2,Ipervenduto (RSI ≤ 30) 🟢,9.69,In Declino 🔴,9.07,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+MLR,Miller Industries Inc,42.14,27.63,Ipervenduto (RSI ≤ 30) 🟢,49.16,In Declino 🔴,48.2,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+OPAD,Offerpad Solutions Inc,0.76,18.81,Ipervenduto (RSI ≤ 30) 🟢,2.18,In Declino 🔴,2.36,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CAPR,Capricor Therapeutics Inc,1.43,26.8,Ipervenduto (RSI ≤ 30) 🟢,7.17,In Declino 🔴,14.36,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ETHA,iShares Ethereum Trust ETF,30.58,24.35,Ipervenduto (RSI ≤ 30) 🟢,45.02,In Declino 🔴,54.68,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GSC1.DE,Gesco SE,12.55,29.8,Ipervenduto (RSI ≤ 30) 🟢,13.65,In Declino 🔴,14.49,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DAM.DE,DATA MODUL Produktion und Vertrieb von elektronischen Systemen AG,22.0,20.78,Ipervenduto (RSI ≤ 30) 🟢,24.84,In Declino 🔴,26.35,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RSL2.DE,R Stahl AG,8.9,17.72,Ipervenduto (RSI ≤ 30) 🟢,11.21,In Declino 🔴,13.83,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+14D.DE,Tokentus Investment AG,0.39,18.53,Ipervenduto (RSI ≤ 30) 🟢,0.59,In Declino 🔴,0.85,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NSKOG.OL,Norske Skog ASA,42.1,71.6,Ipercomprato (RSI ≥ 70) 🔴,40.13,In Crescita 🟢,33.85,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ENDUR.OL,Endur ASA,154.6,77.32,Ipercomprato (RSI ≥ 70) 🔴,130.34,In Crescita 🟢,107.2,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+KLDVK.OL,Kaldvik AS,1.1,23.16,Ipervenduto (RSI ≤ 30) 🟢,3.19,In Declino 🔴,8.04,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DFENS.OL,Fjord Defence Group ASA,17.3,81.85,Ipercomprato (RSI ≥ 70) 🔴,13.84,In Crescita 🟢,13.76,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+5PG.OL,5Th Planet Games A/S,0.5,27.62,Ipervenduto (RSI ≤ 30) 🟢,0.88,In Declino 🔴,1.09,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GDS.PA,Ramsay Generale de Sante SA,2.45,15.85,Ipervenduto (RSI ≤ 30) 🟢,7.89,In Declino 🔴,9.76,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+KEMPOWR.HE,Kempower Oyj,4.7,27.51,Ipervenduto (RSI ≤ 30) 🟢,7.3,In Declino 🔴,11.22,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+WXRP.DE,WisdomTree Physical XRP,26.67,26.66,Ipervenduto (RSI ≤ 30) 🟢,38.95,In Declino 🔴,43.11,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DVYA,iShares Asia/Pacific Dividend ETF,45.44,24.99,Ipervenduto (RSI ≤ 30) 🟢,49.16,In Declino 🔴,46.55,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+ACE.ST,Ascelia Pharma AB,0.35,26.07,Ipervenduto (RSI ≤ 30) 🟢,0.66,In Declino 🔴,2.06,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+UIQL.DE,UBS Core BBG Euro Area Liquid Corp UCITS ETF,10.28,71.83,Ipercomprato (RSI ≥ 70) 🔴,10.21,In Crescita 🟢,10.39,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+XZME.DE,Xtrackers MSCI USA ESG UCITS ETF,9.9,28.94,Ipervenduto (RSI ≤ 30) 🟢,10.91,In Declino 🔴,10.48,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FLCV.DE,Franklin Emerging Markets Sovereign Debt Values UC,28.37,73.17,Ipercomprato (RSI ≥ 70) 🔴,27.64,In Crescita 🟢,27.16,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+XTIP.DE,Xtrackers II TIPS US Inflation-Linked Bond UCITS E,35.35,76.5,Ipercomprato (RSI ≥ 70) 🔴,33.9,In Crescita 🟢,33.18,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+EUEB.DE,iShares EUR Corp Bond Enhanced Active UCITS ETF,5.2,72.37,Ipercomprato (RSI ≥ 70) 🔴,5.16,In Crescita 🟢,5.16,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+UZX,Linkage Global Inc,2.53,87.57,Ipercomprato (RSI ≥ 70) 🔴,2.62,In Declino 🔴,23.03,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FXNC,First National Corp/VA,26.15,26.47,Ipervenduto (RSI ≤ 30) 🟢,29.23,In Declino 🔴,27.13,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+PROV,Provident Financial Holdings Inc,17.06,24.61,Ipervenduto (RSI ≤ 30) 🟢,18.01,In Declino 🔴,16.89,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+CIVB,Civista Bancshares Inc,24.03,19.66,Ipervenduto (RSI ≤ 30) 🟢,27.05,In Declino 🔴,24.91,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CHAI,Core AI Holdings Inc,1.28,26.93,Ipervenduto (RSI ≤ 30) 🟢,4.71,In Declino 🔴,73.82,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GCBC,Greene Bancorp Inc,31.19,19.03,Ipervenduto (RSI ≤ 30) 🟢,33.94,In Declino 🔴,28.75,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+FCCO,First Community Corp/SC,28.7,17.86,Ipervenduto (RSI ≤ 30) 🟢,31.95,In Declino 🔴,29.92,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FNWD,Finward Bancorp,36.01,25.03,Ipervenduto (RSI ≤ 30) 🟢,40.94,In Declino 🔴,36.73,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+ORRF,Orrstown Financial Services Inc,37.24,24.92,Ipervenduto (RSI ≤ 30) 🟢,41.28,In Declino 🔴,38.1,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FKWL,Franklin Wireless Corp,1.42,28.83,Ipervenduto (RSI ≤ 30) 🟢,1.97,In Declino 🔴,3.25,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SUNE,SUNation Energy Inc,0.97,24.46,Ipervenduto (RSI ≤ 30) 🟢,1.93,In Declino 🔴,23.74,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DLHC,DLH Holdings Corp,1.48,28.17,Ipervenduto (RSI ≤ 30) 🟢,3.36,In Declino 🔴,4.84,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SFST,Southern First Bancshares Inc,51.61,22.35,Ipervenduto (RSI ≤ 30) 🟢,58.47,In Declino 🔴,53.44,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+OPNW,OpenWorld Inc,3.02,24.72,Ipervenduto (RSI ≤ 30) 🟢,27.52,In Declino 🔴,68.39,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BNBX,BNB Plus Corp,0.03,27.06,Ipervenduto (RSI ≤ 30) 🟢,0.12,In Declino 🔴,10.07,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PKBK,Parke Bancorp Inc,27.97,19.89,Ipervenduto (RSI ≤ 30) 🟢,31.71,In Declino 🔴,28.3,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+COFS,ChoiceOne Financial Services Inc,31.23,24.28,Ipervenduto (RSI ≤ 30) 🟢,33.91,In Declino 🔴,31.84,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+ISBA,Isabella Bank Corp,33.1,22.32,Ipervenduto (RSI ≤ 30) 🟢,37.86,In Declino 🔴,38.27,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MBOT,Microbot Medical Inc,0.46,29.02,Ipervenduto (RSI ≤ 30) 🟢,1.0,In Declino 🔴,1.78,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+INTZ,Intrusion Inc,0.14,24.55,Ipervenduto (RSI ≤ 30) 🟢,0.49,In Declino 🔴,1.0,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+UONEK,Urban One Inc,0.86,20.82,Ipervenduto (RSI ≤ 30) 🟢,2.87,In Declino 🔴,5.26,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BOTJ,Bank of the James Financial Group Inc,20.74,28.21,Ipervenduto (RSI ≤ 30) 🟢,25.06,In Declino 🔴,21.66,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CREG,Smart Powerr Corp,0.39,93.47,Ipercomprato (RSI ≥ 70) 🔴,0.36,In Declino 🔴,13.42,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+LGO,Largo Inc,0.19,29.29,Ipervenduto (RSI ≤ 30) 🟢,0.4,In Declino 🔴,0.95,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PCB,PCB Bancorp,24.77,18.05,Ipervenduto (RSI ≤ 30) 🟢,27.88,In Declino 🔴,24.81,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+WNEB,Western New England Bancorp Inc,11.87,22.19,Ipervenduto (RSI ≤ 30) 🟢,13.38,In Declino 🔴,12.64,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+CWBC,Community West Bancshares,21.6,23.17,Ipervenduto (RSI ≤ 30) 🟢,24.79,In Declino 🔴,23.42,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+NXPL,NextPlat Corp,5.31,26.87,Ipervenduto (RSI ≤ 30) 🟢,7.46,In Declino 🔴,7.35,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+RIME,Algorhythm Holdings Inc,0.17,26.64,Ipervenduto (RSI ≤ 30) 🟢,1.6,In Declino 🔴,14.69,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TROO,TROOPS Inc,2.93,72.76,Ipercomprato (RSI ≥ 70) 🔴,1.91,In Crescita 🟢,2.02,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+HSCS,HeartSciences Inc,1.12,24.69,Ipervenduto (RSI ≤ 30) 🟢,2.5,In Declino 🔴,2.85,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RMBI,Richmond Mutual BanCorp Inc,13.51,26.38,Ipervenduto (RSI ≤ 30) 🟢,15.25,In Declino 🔴,14.64,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+DSS,DSS Inc,0.28,22.96,Ipervenduto (RSI ≤ 30) 🟢,0.51,In Declino 🔴,0.74,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+AETR,Aetherion Technologies Inc,1.12,20.72,Ipervenduto (RSI ≤ 30) 🟢,1.7,In Declino 🔴,2.19,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FENC,Fennec Pharmaceuticals Inc,17.02,82.03,Ipercomprato (RSI ≥ 70) 🔴,12.27,In Crescita 🟢,9.5,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+BCBP,BCB Bancorp Inc,8.03,24.22,Ipervenduto (RSI ≤ 30) 🟢,8.84,In Declino 🔴,9.07,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PLG,Platinum Group Metals Ltd,0.68,27.66,Ipervenduto (RSI ≤ 30) 🟢,1.09,In Declino 🔴,1.54,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PLBC,Plumas Bancorp,53.45,22.93,Ipervenduto (RSI ≤ 30) 🟢,60.32,In Declino 🔴,53.55,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+CZWI,Citizens Community Bancorp Inc/WI,19.89,20.87,Ipervenduto (RSI ≤ 30) 🟢,22.07,In Declino 🔴,19.59,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+SONM,DNA X Inc,1.32,28.59,Ipervenduto (RSI ≤ 30) 🟢,2.63,In Declino 🔴,9.5,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BCAL,California BanCorp,19.89,26.07,Ipervenduto (RSI ≤ 30) 🟢,21.17,In Declino 🔴,19.19,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+FSBC,Five Star Bancorp,37.35,27.05,Ipervenduto (RSI ≤ 30) 🟢,42.72,In Declino 🔴,39.4,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+FBIZ,First Business Financial Services Inc,64.64,22.75,Ipervenduto (RSI ≤ 30) 🟢,70.46,In Declino 🔴,61.02,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+RRBI,Red River Bancshares Inc,90.05,20.54,Ipervenduto (RSI ≤ 30) 🟢,99.96,In Declino 🔴,85.68,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+MYFW,First Western Financial Inc,27.33,24.7,Ipervenduto (RSI ≤ 30) 🟢,30.05,In Declino 🔴,27.16,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+MNSB,MainStreet Bancshares Inc,16.27,10.44,Ipervenduto (RSI ≤ 30) 🟢,21.33,In Declino 🔴,21.6,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ESOA,Energy Services of America Corp,7.3,29.41,Ipervenduto (RSI ≤ 30) 🟢,9.94,In Declino 🔴,11.67,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SUIG,Sui Group Holdings Ltd,0.43,23.6,Ipervenduto (RSI ≤ 30) 🟢,0.93,In Declino 🔴,1.64,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ASTI,Ascent Solar Technologies Inc,0.65,28.03,Ipervenduto (RSI ≤ 30) 🟢,1.82,In Declino 🔴,3.03,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+OPTT,Ocean Power Technologies Inc,0.22,23.21,Ipervenduto (RSI ≤ 30) 🟢,10.91,In Declino 🔴,58.26,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SCNX,Scienture Holdings Inc,1.23,21.12,Ipervenduto (RSI ≤ 30) 🟢,4.23,In Declino 🔴,17.77,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PPSI,Pioneer Power Solutions Inc,1.57,24.24,Ipervenduto (RSI ≤ 30) 🟢,2.5,In Declino 🔴,3.29,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FVCB,FVCBankcorp Inc,14.72,25.68,Ipervenduto (RSI ≤ 30) 🟢,16.46,In Declino 🔴,15.31,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+RSSS,Research Solutions Inc/CA,3.14,82.8,Ipercomprato (RSI ≥ 70) 🔴,2.44,In Crescita 🟢,2.57,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+RTB,RTB Digital Inc,2.92,27.23,Ipervenduto (RSI ≤ 30) 🟢,6.61,In Declino 🔴,12.6,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+COSO,CoastalSouth Bancshares Inc,25.02,17.86,Ipervenduto (RSI ≤ 30) 🟢,27.14,In Declino 🔴,25.05,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+VIVK,Vivakor Inc,0.7,20.41,Ipervenduto (RSI ≤ 30) 🟢,851.05,In Declino 🔴,175882.7,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SRXH,SRX Global Inc,0.54,29.04,Ipervenduto (RSI ≤ 30) 🟢,1.44,In Declino 🔴,16.4,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SOWG,SOW GOOD INC,1.09,26.61,Ipervenduto (RSI ≤ 30) 🟢,2.23,In Declino 🔴,7.63,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+EU,Encore Energy Corp,0.36,28.2,Ipervenduto (RSI ≤ 30) 🟢,0.77,In Declino 🔴,1.67,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BLRX,BioLine RX Ltd,0.63,22.02,Ipervenduto (RSI ≤ 30) 🟢,1.7,In Declino 🔴,2.84,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MIRA,Mira Pharmaceuticals Inc,0.11,17.38,Ipervenduto (RSI ≤ 30) 🟢,0.52,In Declino 🔴,0.95,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FURY,Fury Gold Mines Ltd,0.34,29.72,Ipervenduto (RSI ≤ 30) 🟢,0.47,In Declino 🔴,0.53,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BRFH,Barfresh Food Group Inc,0.43,29.94,Ipervenduto (RSI ≤ 30) 🟢,0.88,In Declino 🔴,2.05,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GCTK,GlucoTrack Inc,0.11,28.41,Ipervenduto (RSI ≤ 30) 🟢,3.61,In Declino 🔴,290.58,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PYPD,PolyPid Ltd,3.58,25.39,Ipervenduto (RSI ≤ 30) 🟢,4.97,In Declino 🔴,4.39,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+LFWD,Lifeward Ltd,2.15,26.25,Ipervenduto (RSI ≤ 30) 🟢,4.85,In Declino 🔴,8.22,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BNED,Barnes & Noble Education Inc,16.59,79.98,Ipercomprato (RSI ≥ 70) 🔴,12.86,In Crescita 🟢,11.0,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+DTSS,Datasea Inc,1.27,76.26,Ipercomprato (RSI ≥ 70) 🔴,0.69,In Crescita 🟢,1.12,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+MAGH,Magnitude International Ltd,6.76,92.49,Ipercomprato (RSI ≥ 70) 🔴,6.75,In Crescita 🟢,5.82,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+SLGL,Sol-Gel Technologies Ltd,231.25,73.34,Ipercomprato (RSI ≥ 70) 🔴,108.8,In Crescita 🟢,64.72,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+RFL,Rafael Holdings Inc,0.61,22.26,Ipervenduto (RSI ≤ 30) 🟢,1.25,In Declino 🔴,1.57,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+HLSQ,Tessera Defense and Homeland Security Inc,0.01,24.42,Ipervenduto (RSI ≤ 30) 🟢,1.12,In Declino 🔴,10.0,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CADL,Candel Therapeutics Inc,2.34,26.36,Ipervenduto (RSI ≤ 30) 🟢,7.0,In Declino 🔴,7.44,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RBKB,Rhinebeck Bancorp Inc,12.05,28.33,Ipervenduto (RSI ≤ 30) 🟢,12.68,In Declino 🔴,10.85,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+BHST,BioHarvest Sciences Inc,0.91,27.74,Ipervenduto (RSI ≤ 30) 🟢,1.59,In Declino 🔴,3.94,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ACTU,Actuate Therapeutics Inc,0.19,28.02,Ipervenduto (RSI ≤ 30) 🟢,0.61,In Declino 🔴,3.4,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ONCO,Onconetix Inc,1.12,27.38,Ipervenduto (RSI ≤ 30) 🟢,12.19,In Declino 🔴,1808.5,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+INDO,Indonesia Energy Corp Ltd,1.49,22.99,Ipervenduto (RSI ≤ 30) 🟢,2.38,In Declino 🔴,2.9,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SSTO,System1 Inc,0.25,27.38,Ipervenduto (RSI ≤ 30) 🟢,1.46,In Declino 🔴,3.34,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DFSC,DEFSEC Technologies Inc,7.05,82.21,Ipercomprato (RSI ≥ 70) 🔴,2.46,In Crescita 🟢,3.41,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
+GBFH,GBank Financial Holdings Inc,12.25,24.71,Ipervenduto (RSI ≤ 30) 🟢,17.23,In Declino 🔴,27.4,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ICU,SeaStar Medical Holding Corp,0.58,26.03,Ipervenduto (RSI ≤ 30) 🟢,2.01,In Declino 🔴,5.16,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MDAI,Spectral AI Inc,0.63,18.15,Ipervenduto (RSI ≤ 30) 🟢,1.3,In Declino 🔴,1.66,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NVVE,Nuvve Holding Corp,0.22,19.82,Ipervenduto (RSI ≤ 30) 🟢,1.79,In Declino 🔴,238.36,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RMCO,Royalty Management Holding Corp,1.61,27.86,Ipervenduto (RSI ≤ 30) 🟢,2.24,In Declino 🔴,2.37,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+COCH,Envoy Medical Inc,5.17,16.97,Ipervenduto (RSI ≤ 30) 🟢,6.82,In Declino 🔴,8.58,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+VIP,Vulcan Infrastructure and Power Inc,0.5,28.01,Ipervenduto (RSI ≤ 30) 🟢,1.1,In Declino 🔴,1.4,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FLYX,flyExclusive Inc,0.62,26.18,Ipervenduto (RSI ≤ 30) 🟢,1.1,In Declino 🔴,2.14,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BEEP,Mobile Infrastructure Corp,1.71,29.4,Ipervenduto (RSI ≤ 30) 🟢,2.27,In Declino 🔴,2.75,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GROV,Grove Collaborative Holdings,0.46,28.69,Ipervenduto (RSI ≤ 30) 🟢,0.88,In Declino 🔴,1.17,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SNTI,Senti Biosciences Inc,1.24,29.49,Ipervenduto (RSI ≤ 30) 🟢,7.22,In Declino 🔴,38.12,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+EUDA,Euda Health Holdings Ltd,1.65,20.08,Ipervenduto (RSI ≤ 30) 🟢,11.41,In Declino 🔴,29.26,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ACRV,Acrivon Therapeutics Inc,0.36,15.23,Ipervenduto (RSI ≤ 30) 🟢,1.42,In Declino 🔴,1.96,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+JTAI,Jet.AI Inc,0.27,21.45,Ipervenduto (RSI ≤ 30) 🟢,1.03,In Declino 🔴,20.37,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ABTS,Abits Group Inc,0.8,13.95,Ipervenduto (RSI ≤ 30) 🟢,15.1,In Declino 🔴,55.82,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NRSN,NeuroSense Therapeutics Ltd,0.68,27.94,Ipervenduto (RSI ≤ 30) 🟢,3.79,In Declino 🔴,14.15,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+VRAX,Virax Biolabs Group Ltd,0.31,28.87,Ipervenduto (RSI ≤ 30) 🟢,1.4,In Declino 🔴,9.61,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PRZO,ParaZero Technologies Ltd,2.05,20.14,Ipervenduto (RSI ≤ 30) 🟢,9.12,In Declino 🔴,16.86,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+DCX,Digital Currency X Technology Inc,0.14,23.71,Ipervenduto (RSI ≤ 30) 🟢,151.77,In Declino 🔴,70822.23,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GELS,Gelteq Ltd,0.21,28.25,Ipervenduto (RSI ≤ 30) 🟢,0.41,In Declino 🔴,0.86,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+GMEX,GMEX ROBOTICS CORPORATION,0.5,16.17,Ipervenduto (RSI ≤ 30) 🟢,919.02,In Declino 🔴,622938.2,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+VCIG,VCI Global Ltd,1.7,29.25,Ipervenduto (RSI ≤ 30) 🟢,545.43,In Declino 🔴,966839.78,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FMND,Formind Group Inc,5.62,23.14,Ipervenduto (RSI ≤ 30) 🟢,18.38,In Declino 🔴,53.38,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+HUBC,Hub Cyber Security Ltd,0.13,19.68,Ipervenduto (RSI ≤ 30) 🟢,28556.8,In Declino 🔴,7382275.88,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+TRNR,Interactive Strength Inc,0.14,14.9,Ipervenduto (RSI ≤ 30) 🟢,2.16,In Declino 🔴,188.15,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+LOBO,Lobo Technologies Ltd,0.82,13.37,Ipervenduto (RSI ≤ 30) 🟢,3.81,In Declino 🔴,6.46,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ROLR,High Roller Technologies Inc,1.89,28.46,Ipervenduto (RSI ≤ 30) 🟢,3.86,In Declino 🔴,4.5,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MASK,3 E Network Technology Group Ltd,1.48,29.46,Ipervenduto (RSI ≤ 30) 🟢,3.22,In Declino 🔴,60.87,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+NBBK,NB Bancorp Inc,19.57,25.13,Ipervenduto (RSI ≤ 30) 🟢,21.6,In Declino 🔴,20.57,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
+JDZG,Jiade Ltd,1.3,19.21,Ipervenduto (RSI ≤ 30) 🟢,139.59,In Declino 🔴,5442.49,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PBM,Psyence Biomedical Ltd,1.44,29.54,Ipervenduto (RSI ≤ 30) 🟢,3.55,In Declino 🔴,68.45,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ORKT,Orangekloud Technology Inc,0.67,26.86,Ipervenduto (RSI ≤ 30) 🟢,0.95,In Declino 🔴,1.64,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+COOT,Australian Oilseeds Holdings Ltd,0.02,12.19,Ipervenduto (RSI ≤ 30) 🟢,0.34,In Declino 🔴,0.61,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+QNME,Quanome Technologies Inc,0.09,27.49,Ipervenduto (RSI ≤ 30) 🟢,0.34,In Declino 🔴,0.71,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FBLA,FB Bancorp Inc,14.58,17.65,Ipervenduto (RSI ≤ 30) 🟢,16.2,In Declino 🔴,14.24,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+IBAC,IB Acquisition Corp,10.95,70.3,Ipercomprato (RSI ≥ 70) 🔴,10.87,In Crescita 🟢,10.69,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+NTCL,Netclass Technology Inc,1.83,28.33,Ipervenduto (RSI ≤ 30) 🟢,23.74,In Declino 🔴,805.01,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ALF,Centurion Acquisition Corp,10.81,23.78,Ipervenduto (RSI ≤ 30) 🟢,10.88,In Declino 🔴,10.72,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+HODO,House of Doge Inc,0.0,24.95,Ipervenduto (RSI ≤ 30) 🟢,0.34,In Declino 🔴,4.36,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+PSIG,PS International Group Ltd,0.39,20.36,Ipervenduto (RSI ≤ 30) 🟢,3.09,In Declino 🔴,4.06,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ZYN,PTL Ltd,0.22,14.63,Ipervenduto (RSI ≤ 30) 🟢,6.16,In Declino 🔴,36.74,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ELOG,Eastern International Ltd / CN,2.72,82.79,Ipercomprato (RSI ≥ 70) 🔴,1.43,In Crescita 🟢,1.35,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+FCHL,Fitness Champs Holdings Ltd,0.56,16.07,Ipervenduto (RSI ≤ 30) 🟢,502.37,In Declino 🔴,28367.97,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+EURK,Eureka Acquisition Corp,11.6,74.43,Ipercomprato (RSI ≥ 70) 🔴,11.58,In Crescita 🟢,11.24,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+BMGL,Basel Medical Group Ltd,0.37,22.22,Ipervenduto (RSI ≤ 30) 🟢,2.78,In Declino 🔴,12.64,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FMFC,Kandal M Venture Ltd,0.83,25.4,Ipervenduto (RSI ≤ 30) 🟢,4.62,In Declino 🔴,76.51,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BEAG,Bold Eagle Acquisition Corp,10.78,76.25,Ipercomprato (RSI ≥ 70) 🔴,10.66,In Crescita 🟢,10.56,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+UFG,Uni-Fuels Holdings Ltd,0.91,27.94,Ipervenduto (RSI ≤ 30) 🟢,3.34,In Declino 🔴,14.45,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+CJMB,Callan Jmb Inc,0.23,26.37,Ipervenduto (RSI ≤ 30) 🟢,0.92,In Declino 🔴,2.2,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RCT,Redcloud Holdings PLC,1.15,25.31,Ipervenduto (RSI ≤ 30) 🟢,10.82,In Declino 🔴,80.88,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FFTT,Masonglory Ltd,7.45,85.39,Ipercomprato (RSI ≥ 70) 🔴,3.74,In Crescita 🟢,18.66,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+KNRXF,Knorex Ltd,0.0,26.26,Ipervenduto (RSI ≤ 30) 🟢,0.17,In Declino 🔴,0.87,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MB,Masterbeef Group,5.26,70.11,Ipercomprato (RSI ≥ 70) 🔴,3.9,In Declino 🔴,5.77,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+WTF,Waton Financial Ltd,0.48,27.49,Ipervenduto (RSI ≤ 30) 🟢,2.01,In Declino 🔴,3.54,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SORA,AsiaStrategy,1.76,28.37,Ipervenduto (RSI ≤ 30) 🟢,2.24,In Declino 🔴,3.12,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+LPBB,Launch Two Acquisition Corp,10.95,84.17,Ipercomprato (RSI ≥ 70) 🔴,10.82,In Crescita 🟢,10.61,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+LFS,Leifras Co Ltd,1.21,18.39,Ipervenduto (RSI ≤ 30) 🟢,1.93,In Declino 🔴,2.54,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+BXBL,BOXABL Inc,0.6,16.71,Ipervenduto (RSI ≤ 30) 🟢,2.68,In Declino 🔴,7.1,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RANG,Range Capital Acquisition Corp,10.99,71.71,Ipercomprato (RSI ≥ 70) 🔴,10.89,In Crescita 🟢,10.59,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ARAI,Arrive AI Inc,1.32,29.67,Ipervenduto (RSI ≤ 30) 🟢,7.07,In Declino 🔴,99.51,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SLBT,SL SCIENCE HOLDING LTD,0.35,24.8,Ipervenduto (RSI ≤ 30) 🟢,1.52,In Declino 🔴,6.09,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SPEG,Silver Pegasus Acquisition Corp,10.52,75.49,Ipercomprato (RSI ≥ 70) 🔴,10.44,In Crescita 🟢,10.25,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+GMHS,Gamehaus Holdings Inc,4.3,29.2,Ipervenduto (RSI ≤ 30) 🟢,7.03,In Declino 🔴,12.59,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+RAC,Rithm Acquisition Corp,10.65,70.47,Ipercomprato (RSI ≥ 70) 🔴,10.58,In Crescita 🟢,10.43,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+EDHL,Everbright Digital Holding Ltd,8.7,83.23,Ipercomprato (RSI ≥ 70) 🔴,6.23,In Crescita 🟢,12.91,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ELWT,Elauwit Connection Inc,1.83,21.54,Ipervenduto (RSI ≤ 30) 🟢,4.62,In Declino 🔴,6.12,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+POSTI.HE,Posti Group Oyj,10.54,22.86,Ipervenduto (RSI ≤ 30) 🟢,12.22,In Declino 🔴,10.3,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+REED,Reed's Inc,4.33,80.04,Ipercomprato (RSI ≥ 70) 🔴,1.48,In Crescita 🟢,3.15,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
