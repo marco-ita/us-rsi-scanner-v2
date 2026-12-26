@@ -3,24 +3,22 @@ CSCO,Cisco Systems Inc,133.23,76.47,Ipercomprato (RSI ≥ 70) 🔴,110.56,In Cre
 T,AT&T Inc,24.44,71.74,Ipercomprato (RSI ≥ 70) 🔴,23.15,In Crescita 🟢,24.83,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 VZ,Verizon,51.29,73.06,Ipercomprato (RSI ≥ 70) 🔴,47.24,In Crescita 🟢,45.46,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 VOD,Vodafone Group plc-ADR,16.35,72.45,Ipercomprato (RSI ≥ 70) 🔴,15.34,In Crescita 🟢,13.96,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-MTBLY,Moatable Inc-ADR,0.71,77.98,Ipercomprato (RSI ≥ 70) 🔴,0.63,In Declino 🔴,1.22,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+MTBLY,Moatable Inc-ADR,0.71,77.98,Ipercomprato (RSI ≥ 70) 🔴,0.63,In Crescita 🟢,1.21,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 VERU,Veru Inc,1.41,29.14,Ipervenduto (RSI ≤ 30) 🟢,2.1,In Declino 🔴,3.04,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 PDBC,Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF ,10.75,13.53,Ipervenduto (RSI ≤ 30) 🟢,16.51,In Declino 🔴,16.07,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 TEO,Telecom Argentina SA-ADR,12.27,72.94,Ipercomprato (RSI ≥ 70) 🔴,11.51,In Crescita 🟢,11.65,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
 XIFR,XPLR Infrastructure LP,10.78,82.79,Ipercomprato (RSI ≥ 70) 🔴,8.13,In Declino 🔴,9.93,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 AHR,American Healthcare REIT Inc,66.31,77.24,Ipercomprato (RSI ≥ 70) 🔴,57.71,In Crescita 🟢,49.12,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 DTE.DE,Deutsche Telekom AG,29.17,73.58,Ipercomprato (RSI ≥ 70) 🔴,27.04,In Crescita 🟢,28.61,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-EN.PA,Bouygues SA,48.27,75.38,Ipercomprato (RSI ≥ 70) 🔴,44.35,In Crescita 🟢,43.71,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-KER.PA,Kering SA,150.0,24.86,Ipervenduto (RSI ≤ 30) 🟢,193.08,In Declino 🔴,232.64,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-ORA.PA,Orange,17.25,79.53,Ipercomprato (RSI ≥ 70) 🔴,15.5,In Crescita 🟢,15.1,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+EN.PA,Bouygues SA,48.55,76.47,Ipercomprato (RSI ≥ 70) 🔴,44.46,In Crescita 🟢,43.74,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+KER.PA,Kering SA,151.14,27.19,Ipervenduto (RSI ≤ 30) 🟢,192.03,In Declino 🔴,232.23,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+ORA.PA,Orange,17.25,79.62,Ipercomprato (RSI ≥ 70) 🔴,15.54,In Crescita 🟢,15.11,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 LDO.MI,Leonardo SpA,61.29,75.4,Ipercomprato (RSI ≥ 70) 🔴,52.75,In Crescita 🟢,50.91,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 SFER.MI,Salvatore Ferragamo Company,4.99,24.07,Ipervenduto (RSI ≤ 30) 🟢,6.58,In Declino 🔴,7.24,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 SPM.MI,Saipem Spa,5.37,70.81,Ipercomprato (RSI ≥ 70) 🔴,4.62,In Crescita 🟢,3.72,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 TIT.MI,Telecom Italia S.p.A.,6.03,71.78,Ipercomprato (RSI ≥ 70) 🔴,6.05,In Declino 🔴,5.82,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-IDR.MC,Indra Sistemas SA,70.84,70.31,Ipercomprato (RSI ≥ 70) 🔴,61.35,In Crescita 🟢,50.92,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-OHLA.MC,OHL,4.01,91.11,Ipercomprato (RSI ≥ 70) 🔴,1.04,In Crescita 🟢,0.54,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-SCYR.MC,Sacyr,4.59,70.98,Ipercomprato (RSI ≥ 70) 🔴,4.27,In Crescita 🟢,4.11,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-TRE.MC,Tecnicas Reunidas,36.02,70.17,Ipercomprato (RSI ≥ 70) 🔴,30.29,In Crescita 🟢,27.44,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+IDR.MC,Indra Sistemas SA,71.28,71.13,Ipercomprato (RSI ≥ 70) 🔴,61.6,In Crescita 🟢,51.02,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+SCYR.MC,Sacyr,4.61,72.19,Ipercomprato (RSI ≥ 70) 🔴,4.27,In Crescita 🟢,4.11,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
 TDTH,Trident Digital Tech Holdings Ltd,0.09,26.89,Ipervenduto (RSI ≤ 30) 🟢,0.86,In Declino 🔴,8.53,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 COMT,iShares GSCI Commodity Dynamic Roll Strategy ETF,21.21,15.07,Ipervenduto (RSI ≤ 30) 🟢,32.58,In Declino 🔴,31.12,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 SKYD,Skydance Corp,8.77,70.18,Ipercomprato (RSI ≥ 70) 🔴,8.12,In Crescita 🟢,10.47,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
@@ -31,12 +29,8 @@ LEN,Lennar Corp,63.16,24.92,Ipervenduto (RSI ≤ 30) 🟢,79.33,In Declino 🔴,
 CRM,Salesforce Inc,156.67,26.92,Ipervenduto (RSI ≤ 30) 🟢,197.89,In Declino 🔴,220.08,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
 WSM,Williams-Sonoma Inc,177.08,29.62,Ipervenduto (RSI ≤ 30) 🟢,217.18,In Declino 🔴,207.29,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
 AMT,American Tower Corp,204.29,73.57,Ipercomprato (RSI ≥ 70) 🔴,184.96,In Crescita 🟢,185.57,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
-PUM.DE,PUMA AG,18.44,25.96,Ipervenduto (RSI ≤ 30) 🟢,23.38,In Declino 🔴,24.22,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
-UI,Ubiquiti Inc,842.15,74.04,Ipercomprato (RSI ≥ 70) 🔴,669.94,In Crescita 🟢,600.65,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-WELL,Welltower Inc,266.81,73.57,Ipercomprato (RSI ≥ 70) 🔴,242.96,In Crescita 🟢,208.95,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-VMRK,Vivmark Residential,68.72,71.31,Ipercomprato (RSI ≥ 70) 🔴,64.67,In Crescita 🟢,64.92,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
-GBLB.BR,Groupe Bruxelles Lambert,84.05,70.42,Ipercomprato (RSI ≥ 70) 🔴,78.26,In Crescita 🟢,76.37,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
-ELIS.PA,Elis SA,26.3,76.28,Ipercomprato (RSI ≥ 70) 🔴,24.13,In Crescita 🟢,24.15,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
-SPWH,Sportsman's Warehouse Holdings Inc,2.75,80.59,Ipercomprato (RSI ≥ 70) 🔴,1.5,In Crescita 🟢,1.62,In Crescita 🟢,SMA 40 SOTTO SMA 200 🔴
-CFFN,Capitol Federal Financial Inc,7.0,26.72,Ipervenduto (RSI ≤ 30) 🟢,7.98,In Declino 🔴,7.47,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
-MJ,ETFMG Alternative Harvest ETF,15.6,27.68,Ipervenduto (RSI ≤ 30) 🟢,21.13,In Declino 🔴,24.39,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+SGMOQ,Sangamo Therapeutics Inc,0.12,72.32,Ipercomprato (RSI ≥ 70) 🔴,0.12,In Declino 🔴,0.32,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+FACC.VI,Dormant 3474,19.98,81.08,Ipercomprato (RSI ≥ 70) 🔴,15.67,In Crescita 🟢,13.11,In Crescita 🟢,SMA 40 SOPRA SMA 200 🟢
+ATHXQ,Athersys Inc,0.0,0.01,Ipervenduto (RSI ≤ 30) 🟢,0.0,In Declino 🔴,0.0,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+USNA,USANA Health Sciences Inc,18.25,72.64,Ipercomprato (RSI ≥ 70) 🔴,15.57,In Crescita 🟢,20.09,In Declino 🔴,SMA 40 SOTTO SMA 200 🔴
+KRBN,KraneShares Global Carbon ETF,29.23,28.56,Ipervenduto (RSI ≤ 30) 🟢,33.19,In Declino 🔴,32.44,In Declino 🔴,SMA 40 SOPRA SMA 200 🟢
